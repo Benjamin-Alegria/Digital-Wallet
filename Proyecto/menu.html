@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Wallet - Menú Principal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="navbar-content">
+            <div class="logo">
+                <span class="logo-icon">💳</span>
+                <span>Digital Wallet</span>
+            </div>
+            <div class="user-menu">
+                <span class="user-name" id="userName">Usuario</span>
+                <button class="btn-logout" id="logoutBtn">Cerrar Sesión</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-container">
+        <div class="sidebar">
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-section="dashboard">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-section="balance">
+                    <span class="icon">💰</span>
+                    <span>Mi Saldo</span>
+                </a>
+                <a href="#" class="nav-item" data-section="history">
+                    <span class="icon">📜</span>
+                    <span>Historial</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <section id="dashboard" class="content-section active">
+                <div class="section-header">
+                    <h1>Dashboard</h1>
+                    <p>Bienvenido a tu Digital Wallet</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="card balance-card">
+                        <div class="card-header">
+                            <span class="card-title">Saldo Total</span>
+                            <span class="card-icon">💵</span>
+                        </div>
+                        <div class="balance-amount" id="totalBalance">$755.250</div>
+                        <p class="card-subtitle">Actualizado hoy</p>
+                    </div>
+
+                    <div class="card stats-card">
+                        <div class="card-header">
+                            <span class="card-title">Transacciones (ultimos 30 dias)</span>
+                            <span class="card-icon">📈</span>
+                        </div>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Enviadas</span>
+                                <span class="stat-value">12</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Recibidas</span>
+                                <span class="stat-value">8</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                <div class="card recent-transactions">
+                    <div class="card-header">
+                        <span class="card-title">Transacciones Recientes</span>
+                    </div>
+                    <div class="transactions-list" id="transactionsList">
+                        <div class="transaction-item">
+                            <div class="transaction-info">
+                                <span class="transaction-name">Lider Supermercado LTDA</span>
+                                <span class="transaction-date">09 de enero 2026</span>
+                            </div>
+                            <span class="transaction-amount negative">-$340.270</span>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="transaction-info">
+                                <span class="transaction-name">Sueldo - Empleador</span>
+                                <span class="transaction-date">04 de enero 2026</span>
+                            </div>
+                            <span class="transaction-amount positive">+$1.095.520</span>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="transaction-info">
+                                <span class="transaction-name">Amazon Prime Video</span>
+                                <span class="transaction-date">02 de enero 2026</span>
+                            </div>
+                            <span class="transaction-amount negative">-$6.490</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="balance" class="content-section">
+                <div class="section-header">
+                    <h1>Mi Saldo</h1>
+                </div>
+                <div class="card large-balance">
+                    <div class="balance-display">
+                        <span class="balance-label">Saldo Disponible</span>
+                        <div class="balance-amount-large">$755.250</div>
+                    </div>
+                    <div class="balance-details">
+                        <div class="detail-item">
+                            <span>Entradas Totales</span>
+                            <span class="positive">+$1.095.520</span>
+                        </div>
+                        <div class="detail-item">
+                            <span>Salidas Totales</span>
+                            <span class="negative">-$340.270</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="history" class="content-section">
+                <div class="section-header">
+                    <h1>Historial de Transacciones</h1>
+                </div>
+
+                <div class="filters">
+                    <input type="text" id="searchTransactions" placeholder="Buscar transacciones...">
+                    <select id="filterType">
+                        <option value="">Todos</option>
+                        <option value="sent">Enviadas</option>
+                        <option value="received">Recibidas</option>
+                    </select>
+                </div>
+
+                <div class="card">
+                    <table class="transactions-table">
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Descripción</th>
+                                <th>Tipo</th>
+                                <th>Monto</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transactionsTable">
+                            <tr>
+                                <td>09 enero 2026</td>
+                                <td>Lider Supermercado LTDA</td>
+                                <td><span class="badge sent">Enviada</span></td>
+                                <td class="negative">-$340.270</td>
+                            </tr>
+                            <tr>
+                                <td>04 enero 2026</td>
+                                <td>Sueldo - Empleador</td>
+                                <td><span class="badge received">Recibida</span></td>
+                                <td class="positive">+$1.095.520</td>
+                            </tr>
+                            <tr>
+                                <td>02 enero 2026</td>
+                                <td>Amazon Prime Video</td>
+                                <td><span class="badge sent">Enviada</span></td>
+                                <td class="negative">-$6.490</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+        </div>
+    </div>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>
