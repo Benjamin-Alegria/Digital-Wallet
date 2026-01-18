@@ -7,20 +7,20 @@ const emailError = document.getElementById('emailError');
 const passwordError = document.getElementById('passwordError');
 const loginMessage = document.getElementById('loginMessage');
 
-// Datos de demostración
+// Datos de Validacion para demostración del Proyecto
 const demoCredentials = {
     email: 'demo@wallet.com',
     password: 'password123'
 };
 
-// Mostrar/Ocultar contraseña
+// Funcion para mostrar y ocultar la contraseña
 togglePasswordBtn.addEventListener('click', function() {
     const type = passwordInput.type === 'password' ? 'text' : 'password';
     passwordInput.type = type;
     togglePasswordBtn.textContent = type === 'password' ? '❌' : '👁️';
 });
 
-// Validación de email
+// Funcion para validar si la informacion entregada es un correo electrónico
 function validateEmail(email) {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     return emailRegex.test(email);
@@ -76,7 +76,7 @@ loginForm.addEventListener('submit', function(e) {
     loginBtn.textContent = 'Iniciando sesión...';
 
     setTimeout(() => {
-        // Verificar credenciales de demostración
+        // Verificar si se ingresaron las credenciales de demostración
         if (email === demoCredentials.email && password === demoCredentials.password) {
             // Login exitoso
             loginMessage.textContent = '✓ ¡Bienvenido! Redirigiendo...';
@@ -106,7 +106,7 @@ loginForm.addEventListener('submit', function(e) {
     }, 1500);
 });
 
-// Cargar email guardado si existe
+// Cargar email guardado con la funcion recuerdame si es que existe
 window.addEventListener('load', function() {
     const savedEmail = localStorage.getItem('walletUser');
     if (savedEmail) {
@@ -115,7 +115,7 @@ window.addEventListener('load', function() {
     }
 });
 
-// Validación en tiempo real
+// Validación en tiempo real si es que los datos del correo y contraseña son correctos y validos
 emailInput.addEventListener('blur', function() {
     if (this.value && !validateEmail(this.value)) {
         emailError.textContent = 'Correo inválido';

@@ -23,7 +23,7 @@ logoutBtn.addEventListener('click', function() {
     }
 });
 
-// Navegación del menú lateral
+// Navegación del menú
 const navItems = document.querySelectorAll('.nav-item');
 const sections = document.querySelectorAll('.content-section');
 
@@ -40,7 +40,7 @@ navItems.forEach(item => {
     });
 });
 
-// Búsqueda de transacciones
+// Búsqueda de transacciones según filtro de enviado y recibido, además de nombre o detalle de la transacción
 const searchInput = document.getElementById('searchTransactions');
 const filterSelect = document.getElementById('filterType');
 

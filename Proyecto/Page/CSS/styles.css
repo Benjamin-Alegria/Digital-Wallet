@@ -38,7 +38,6 @@ body {
     }
 }
 
-/* Logo Section */
 .logo-section {
     text-align: center;
     margin-bottom: 40px;
@@ -70,7 +69,6 @@ body {
     font-size: 14px;
 }
 
-/* Form */
 .login-form {
     margin-top: 30px;
 }
@@ -137,7 +135,6 @@ body {
     min-height: 16px;
 }
 
-/* Checkbox */
 .form-group.checkbox {
     display: flex;
     align-items: center;
@@ -156,7 +153,6 @@ body {
     font-weight: 400;
 }
 
-/* Button */
 .btn-login {
     width: 100%;
     padding: 12px;
@@ -186,7 +182,6 @@ body {
     transform: none;
 }
 
-/* Messages */
 .login-message {
     padding: 12px;
     border-radius: 6px;
@@ -208,7 +203,6 @@ body {
     border: 1px solid #f5c6cb;
 }
 
-/* Footer Links */
 .footer-links {
     text-align: center;
     margin-top: 20px;
@@ -233,7 +227,6 @@ body {
     margin: 0 10px;
 }
 
-/* Demo Info */
 .demo-info {
     margin-top: 20px;
     padding: 12px;
@@ -244,7 +237,6 @@ body {
     text-align: center;
 }
 
-/* Responsive */
 @media (max-width: 480px) {
     .login-card {
         padding: 30px 20px;
@@ -259,9 +251,8 @@ body {
     }
 }
 
-/* ======================== MENU/DASHBOARD STYLES ======================== */
+/* ======================== Seccion de ESTILO de MENU  ======================== */
 
-/* Navbar */
 .navbar {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
@@ -319,7 +310,6 @@ body {
     border-color: white;
 }
 
-/* Menu Container */
 .menu-container {
     display: flex;
     max-width: 1400px;
@@ -327,7 +317,6 @@ body {
     min-height: calc(100vh - 70px);
 }
 
-/* Sidebar */
 .sidebar {
     width: 260px;
     background: #f8f9fa;
@@ -371,7 +360,6 @@ body {
     font-size: 20px;
 }
 
-/* Main Content */
 .main-content {
     flex: 1;
     padding: 30px;
@@ -414,7 +402,6 @@ body {
     font-size: 16px;
 }
 
-/* Cards */
 .card {
     background: white;
     border-radius: 10px;
@@ -446,7 +433,6 @@ body {
     margin-top: 10px;
 }
 
-/* Dashboard Grid */
 .dashboard-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -454,7 +440,6 @@ body {
     margin-bottom: 20px;
 }
 
-/* Balance Card */
 .balance-card {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
@@ -474,7 +459,6 @@ body {
     margin: 15px 0;
 }
 
-/* Stats Card */
 .stats {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -500,7 +484,6 @@ body {
     color: #667eea;
 }
 
-/* Action Card */
 .quick-actions {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -524,7 +507,6 @@ body {
     border-color: #667eea;
 }
 
-/* Transactions */
 .recent-transactions {
     grid-column: 1 / -1;
 }
@@ -576,7 +558,6 @@ body {
     color: #e74c3c;
 }
 
-/* Balance Display */
 .large-balance {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
@@ -622,7 +603,6 @@ body {
     color: #ff7b54 !important;
 }
 
-/* Form */
 .form {
     max-width: 500px;
 }
@@ -674,7 +654,6 @@ body {
     padding-left: 35px;
 }
 
-/* Buttons */
 .btn-primary {
     width: 100%;
     padding: 12px;
@@ -707,10 +686,6 @@ body {
     background: #e0e6ff;
 }
 
-/* Wallet Address */
-.wallet-address {
-    margin-top: 30px;
-}
 
 .address-display {
     display: flex;
@@ -744,7 +719,6 @@ body {
     background: #764ba2;
 }
 
-/* Filters */
 .filters {
     display: flex;
     gap: 15px;
@@ -766,7 +740,6 @@ body {
     border-color: #667eea;
 }
 
-/* Table */
 .transactions-table {
     width: 100%;
     border-collapse: collapse;
@@ -793,7 +766,6 @@ body {
     background: #f8f9fa;
 }
 
-/* Badge */
 .badge {
     display: inline-block;
     padding: 4px 12px;
@@ -812,7 +784,6 @@ body {
     color: #27ae60;
 }
 
-/* Toggle Switch */
 .toggle {
     position: relative;
     width: 50px;
@@ -853,7 +824,6 @@ body {
     left: 26px;
 }
 
-/* Responsive */
 @media (max-width: 1024px) {
     .menu-container {
         flex-direction: column;
